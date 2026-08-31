@@ -1,0 +1,19 @@
+Line 903: <div class="pre-jp jp">影の道</div>
+Line 922: <a class="nav-link" href="#gate" data-cursor><span>Temples</span><span class="alt">伽藍</span></a>
+Line 923: <a class="nav-link" href="#pathways" data-cursor><span>Gardens</span><span class="alt">庭園</span></a>
+Line 924: <a class="nav-link" href="#lessons" data-cursor><span>Rituals</span><span class="alt">神事</span></a>
+Line 925: <a class="nav-link" href="#eternity" data-cursor><span>Afterlight</span><span class="alt">残光</span></a>
+Line 966: <span class="peek-cap"><b class="jp">山門</b><i>Sanmon — before the bell</i></span>
+Line 972: <span class="v jp">影の道</span>
+Line 991: <span class="k"><b>01</b> — The Sanmon</span><span class="rule"></span><span class="k jp">山門</span>
+Line 1035: <span class="k"><b>02</b> — Still Gardens</span><span class="rule"></span><span class="k jp">庭園</span>
+Line 1042: <div class="card-lab"><b>Approach</b><span class="jp">参道</span></div>
+Line 1050: <div class="card-lab"><b>Lanterns</b><span class="jp">灯籠</span></div>
+Line 1058: <div class="card-lab"><b>Moonwater</b><span class="jp">月影</span></div>
+Line 1080: <span class="k"><b>03</b> — Sacred Craft</span><span class="rule"></span><span class="k jp">手業</span>
+Line 1090: <h3>The Hidden Gate<em class="jp">山門</em></h3>
+Line 1096: <h3>Borrowed Scenery<em class="jp">借景</em></h3>
+Line 1102: <h3>Charred Cypress<em class="jp">焼杉</em></h3>
+Line 1108: <h3>Lantern Light<em class="jp">灯籠</em></h3>
+Line 1114: <h3>The Vermilion Moon<em class="jp">朱月</em></h3>
+Line 1191: <span class="jp">静けさは一つの技である</span>
